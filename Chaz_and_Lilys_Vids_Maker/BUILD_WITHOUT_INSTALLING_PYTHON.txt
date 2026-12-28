@@ -1,0 +1,29 @@
+BUILD THE EXE WITHOUT INSTALLING PYTHON ON YOUR LAPTOP
+
+This project includes a GitHub Actions workflow that builds the Windows EXE
+on GitHub's cloud Windows computer. Python is installed only on that cloud
+build machine, not on your laptop.
+
+1. Create/sign in to a GitHub account at https://github.com/
+2. Create a new repository. You can name it:
+   chaz-and-lilys-vids-maker
+3. Upload the contents of this project ZIP to the repository.
+   Make sure the .github/workflows/build-windows.yml file is included.
+4. Open the repository's Actions tab.
+5. Select "Build Windows EXE" and click "Run workflow"
+   (or push/commit the files to the main branch to trigger a build).
+6. Wait for the workflow to finish successfully.
+7. Open the completed workflow run and download the artifact named:
+   Chaz-and-Lilys-Vids-Maker-Windows
+8. Extract the downloaded artifact. It contains:
+   Chaz and Lily's Vids Maker.exe
+
+After that, run the EXE directly. Python is not required on your laptop.
+
+IMPORTANT:
+- This is a cloud build, so a GitHub account and internet access are needed.
+- The app's current video export feature still calls FFmpeg. The EXE is
+  standalone with respect to Python, but FFmpeg is not bundled in this
+  starter build yet. We should bundle FFmpeg in a later build so the finished
+  app needs no separate runtime tools.
+- The current app is an early prototype; editing features are still limited.
