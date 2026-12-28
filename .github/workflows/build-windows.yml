@@ -18,10 +18,10 @@ jobs:
           python-version: '3.11'
 
       - name: Install build dependencies
-        run: python -m pip install -r requirements.txt
+        run: python -m pip install -r Chaz_and_Lilys_Vids_Maker/requirements.txt
 
       - name: Build standalone Windows executable
-        run: python -m PyInstaller --noconfirm --clean --windowed --onefile --name "Chaz and Lily's Vids Maker" main.py
+        run: python -m PyInstaller --noconfirm --clean --windowed --onefile --name "Chaz and Lily's Vids Maker" Chaz_and_Lilys_Vids_Maker/main.py
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
